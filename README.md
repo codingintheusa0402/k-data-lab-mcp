@@ -119,7 +119,7 @@ Every K Data Lab Actor on Apify, with what it returns and its price as Apify sho
 
 ### Music
 
-- [K-pop Chart Scraper](https://apify.com/k-data-lab/korean-music-chart-scraper): K-pop chart rankings from Melon, Genie, Bugs, FLO and NAVER VIBE: rank per platform, combined rank, all-kill flag, song search. From $0.15 per 1,000 결과 행 (unified or platform chart row). [details](https://www.kdatalab.org/actors/korean-music-chart-scraper)
+- [K-pop Chart Scraper](https://apify.com/k-data-lab/korean-music-chart-scraper): K-pop chart rankings from Melon, Genie, Bugs and FLO: rank per platform, combined rank, all-kill flag, song search. From $0.15 per 1,000 결과 행 (unified or platform chart row). [details](https://www.kdatalab.org/actors/korean-music-chart-scraper)
 - [Spotify Scraper: Play Count, Monthly Listeners, Playlist Export](https://apify.com/k-data-lab/spotify-scraper): Spotify scraper and playlist scraper: playlist tracks to CSV/Excel with play counts, artist monthly listeners and followers, albums, search. From $0.35 per 1,000 results. [details](https://www.kdatalab.org/actors/spotify-scraper)
 
 ### Jobs
@@ -183,7 +183,7 @@ Every K Data Lab Actor on Apify, with what it returns and its price as Apify sho
 - [Email Verifier](https://apify.com/k-data-lab/email-verifier): One row per email: ok, risky or invalid, with the reason. From $0.30 per 1,000 emails verified. [details](https://www.kdatalab.org/actors/email-verifier)
 - [Google Maps Email Extractor](https://apify.com/k-data-lab/google-maps-email-extractor): Google Maps businesses with an email from their own website: phones, social links, address, rating, Maps IDs, optional LinkedIn company data. From $0.60 per 1,000 business with an emails. [details](https://www.kdatalab.org/actors/google-maps-email-extractor)
 - [Google Maps Scraper](https://apify.com/k-data-lab/google-maps-scraper): Google Maps places: name, address, phone, website, rating, hours, IDs. From $0.20 per 1,000 places. [details](https://www.kdatalab.org/actors/google-maps-scraper)
-- [LinkedIn Company Posts Scraper](https://apify.com/k-data-lab/linkedin-company-posts-scraper): LinkedIn company posts (company updates): text, date, reactions, comments, media, hashtags, post link. From $0.50 per 1,000 posts. [details](https://www.kdatalab.org/actors/linkedin-company-posts-scraper)
+- [LinkedIn Company Posts Scraper](https://apify.com/k-data-lab/linkedin-company-posts-scraper): LinkedIn company posts (company updates): text, date, reactions, comments, media, reshared original. From $0.50 per 1,000 posts. [details](https://www.kdatalab.org/actors/linkedin-company-posts-scraper)
 - [LinkedIn Company Scraper](https://apify.com/k-data-lab/linkedin-company-scraper): LinkedIn company pages: website, industry, size, employees, followers, offices, latest posts and, if you want, the open jobs count. From $0.40 per 1,000 companies. [details](https://www.kdatalab.org/actors/linkedin-company-scraper)
 
 ### Research & Web
